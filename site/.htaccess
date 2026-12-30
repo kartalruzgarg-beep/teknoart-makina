@@ -1,0 +1,10 @@
+ErrorDocument 404 /404.html
+# Addresses of the old WordPress site
+RedirectMatch 301 ^/panjur-kutu-lamel-kesim-makinasi\.html$ /urunler/
+RedirectMatch 301 ^/shutter-box-lamella-cutting-machine\.html$ /en/products/
+RedirectMatch 301 ^/en/category/ /en/products/
+RedirectMatch 301 ^/category/.*-en/?$ /en/products/
+RedirectMatch 301 ^/category/hakkimizda/?$ /hakkimizda/
+RedirectMatch 301 ^/(category|tag)/ /urunler/
+RedirectMatch 301 ^/author/ /hakkimizda/
+RedirectMatch 301 ^/(comments/)?feed/?$ /
